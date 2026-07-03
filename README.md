@@ -81,6 +81,27 @@ The freeCodeCamp.org community is possible thanks to thousands of kind volunteer
 
 > #### [Please follow these steps to contribute](https://contribute.freecodecamp.org).
 
+#### Quick Start for Contributors
+
+1. Fork and clone the repo
+2. Install dependencies: `pnpm install`
+3. Start the dev server: `pnpm run develop`
+4. Create a branch for your change
+5. Make your changes and test them locally
+6. Submit a pull request
+
+For curriculum changes, run the linter before submitting:
+
+```bash
+pnpm run lint
+```
+
+For client changes, also run the type checker:
+
+```bash
+pnpm run build
+```
+
 Recent Contributions:
 
 ![Alt](https://repobeats.axiom.co/api/embed/89be0a1a1c8f641c54f9234a7423e7755352c746.svg 'Repobeats analytics image')
